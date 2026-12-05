@@ -675,6 +675,8 @@ extension MsalAuthPlugin {
                 flutterErrorCode = "MDM_ENROLLMENT_RETRY"
             case .serverInvalidRequestResetPasswordRequired:
                 flutterErrorCode = "PASSWORD_RESET_REQUIRED"
+            case .invalidExternalKeyPair:
+                flutterErrorCode = "INVALID_EXTERNAL_KEY_PAIR"
             @unknown default:
                 // Never leave the code empty: `flutterErrorCode` is force-unwrapped.
                 flutterErrorCode = "UNKNOWN_MSAL_ERROR"
